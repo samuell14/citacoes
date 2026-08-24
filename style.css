@@ -1,0 +1,14 @@
+.frase {
+    font-size: 30px;
+    text-align: center;
+}
+.button {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.autor {
+    font-weight: bold;
+}
